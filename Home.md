@@ -11,4 +11,4 @@
 - [[Project]]
 - [[Testing]]
 - [[Yarn]]
-- [[MyProgress]]
+- [[My Progress]]
