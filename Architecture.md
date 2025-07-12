@@ -3,6 +3,7 @@
 ## 📌 Overview
 
 **WingTek Notions** is a full-stack application designed to manage knitting inventory, patterns, and community messaging. The architecture leverages a modern front-end with Angular, a secure and scalable .NET Core API backend, and a relational SQL Server database for persistent storage.
+<img width="516" height="349" alt="image" src="https://github.com/user-attachments/assets/d979729c-185b-411c-b4de-f7b9c34b9fa2" />
 
 ---
 
