@@ -1,3 +1,3 @@
 - [[July 12, 2025]]
 - [[July 13, 2025]]
--[[https://github.com/wingtek2020/WingTekNotions/wiki/Share-Expo-App]]
+- [[Share Expo App]]
