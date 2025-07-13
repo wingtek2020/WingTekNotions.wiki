@@ -12,19 +12,19 @@
 ### 🖥️ Frontend (Admin Portal)
 - **Framework:** Angular 18+
 - **Language:** TypeScript
-- **UI Kit:** MDB Angular UI Kit
+- **Tim's Creative react templates
 - **Build Tool:** Angular CLI / esbuild
-- **Authentication:** Okta (or JWT if preferred)
-- **Deployment:** Static site (Azure Blob, Vercel, or S3)
+- **Authentication:** JWT
+- **Deployment:** Static site (MyWindowsHosting)
 
 ### 🔗 Backend API
 - **Framework:** ASP.NET Core 8 Web API
 - **Language:** C#
 - **Architecture:** Clean Architecture / Onion Architecture
-- **Authentication & Authorization:** Okta or JWT Bearer Tokens
+- **Authentication & Authorization:** JWT Bearer Tokens, Ravelry, Google, etc..
 - **Dev Pattern:** Repository + Service Layer + DTOs
 - **Documentation:** Swagger / Swashbuckle
-- **DevOps:** Azure DevOps or GitHub Actions for CI/CD
+- **DevOps:** TBD
 
 ### 🗃️ Database
 - **Engine:** SQL Server
@@ -40,7 +40,7 @@
 - **Language:** TypeScript
 - **Navigation:** React Navigation
 - **Authentication:** Token-based (stored via AsyncStorage)
-- **Backend Integration:** API calls via Axios or Fetch
+- **Backend Integration:** API calls via .Net Core
 - **Features:** Offline support (optional), push notifications, chat UI
 
 ---
@@ -62,11 +62,11 @@
 - **Git Repos:** Monorepo or split repos for API, Angular, Mobile
 - **Branch Strategy:** `main`, `dev`, `mobile`, `feature/*`
 - **Local Dev Setup:** 
-  - SQL Server via Docker or local instance
+  - SQL Server local instance
   - `.env` or appsettings.json for environment configs
   - Angular: `ng serve`, API: `dotnet run`, Mobile: `expo start`
 - **Testing:**
-  - Angular: Jest, Cypress
+  - Angular: Jest
   - API: xUnit or NUnit
   - Mobile: Expo unit tests, manual device QA
 
@@ -74,7 +74,7 @@
 
 ## 🔒 Security & Roles
 
-- **Authentication:** Okta SSO or custom JWT
+- **Authentication:** custom JWT
 - **Roles:** Admin, Regular User
 - **Security Considerations:**
   - CORS config
@@ -95,7 +95,7 @@
 
 ---
 
-## 📈 Scaling Considerations
+## 📈 Scaling Considerations - TBD
 
 - Modular API structure allows vertical domain growth
 - Use EF Core split DbContexts for isolated domains (if needed)
