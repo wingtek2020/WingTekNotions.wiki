@@ -1,4 +1,4 @@
-# FastEndpoints .NET 8 + EF Core + Okta + Azure App Service — Weekend Checklist
+# FastEndpoints .NET 8 + EF Core + Okta + Azure App Service 
 
 > Goal: Ship a **.NET 8 (LTS)** FastEndpoints API with EF Core + JWT (Okta) locally, then deploy to **Azure App Service Free (F1)**. (.NET 10 can wait until GA.)
 
